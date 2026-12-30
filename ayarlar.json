@@ -1,0 +1,20 @@
+{
+  "son_dosya": "listeler\\İcra tahsilat hukuk bürosu.txt",
+  "kaynak": "osm",
+  "yeni_dosya": true,
+  "google_anahtari": "",
+  "son_dosyalar": {
+    "txt": "listeler\\İcra tahsilat hukuk bürosu.txt",
+    "xlsx": "listeler\\İcra tahsilat hukuk bürosu-1.xlsx"
+  },
+  "moduller": [
+    "web",
+    "eposta",
+    "departman",
+    "sabit",
+    "cep",
+    "sosyal"
+  ],
+  "osm_yedek": false,
+  "sabit_haric": false
+}
