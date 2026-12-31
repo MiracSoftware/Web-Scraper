@@ -1,2 +1,0 @@
-# yanlis-alan-adi = dogru adres
-pudinghotels.com = https://www.pudinghotel.com/

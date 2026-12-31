@@ -1,0 +1,25 @@
+# Toplanan veriler GitHub'a gitmez
+listeler/
+loglar/
+raporlar/
+*.xlsx
+*.xlsm
+*.xls
+*.csv
+*.txt
+*.yaziliyor
+
+# Yerel ayarlar (dosya yolları, API anahtarı)
+ayarlar.json
+presetler.json
+presetler.bozuk.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.venv-win/
+
+# Veri içermeyen, programa gereken dosyalar
+!requirements.txt
+!izinli_kisiler_sablon.csv
